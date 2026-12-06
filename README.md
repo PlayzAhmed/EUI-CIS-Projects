@@ -27,7 +27,7 @@ A running timeline/index of what went into each folder and what stuck with me:
 
 | Term / Year | Course | Project | What I Built | Key Takeaway / Memory | Folder |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| *e.g., Fall 2024* | *Course Name* | *Project Name* | *Short description* | *What clicked, broke, or mattered* | `./<course-name>/<project-name>/` |
+| *Fall 2026* | *C-CS111 Introduction to Computing and Programming* | *Sudoku* | *We are building sudoku using c++ only* | *Still in progress....* | `./<c-cs111>/<sudoku>/` |
 
 ---
 
