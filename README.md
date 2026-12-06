@@ -25,9 +25,34 @@ EUI-CIS-Projects/
 
 A running timeline/index of what went into each folder and what stuck with me:
 
-| Term / Year | Course | Project | What I Built | Key Takeaway / Memory | Folder |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| *Fall 2026* | *C-CS111 Introduction to Computing and Programming* | *Sudoku* | *We are building sudoku using c++ only* | *Still in progress....* | `./<c-cs111>/<sudoku>/` |
+<table>
+  <thead>
+    <tr>
+      <th>Semester</th>
+      <th>Course</th>
+      <th>Project</th>
+      <th>What I Built</th>
+      <th>Key Takeaway / Memory</th>
+      <th>Folder</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2"><em>Fall 2026</em></td>
+      <td rowspan="2"><em>C-CS111 Introduction to Computing and Programming</em></td>
+      <td><em>Sudoku</em></td>
+      <td><em>We are building sudoku using c++ only</em></td>
+      <td><em>Still in progress....</em></td>
+      <td><a href="./c-cs111/sudoku/"><code>./c-cs111/sudoku/</code></a></td>
+    </tr>
+    <tr>
+      <td><em>Project 2</em></td>
+      <td><em>Description</em></td>
+      <td><em>Notes</em></td>
+      <td><code>./c-cs111/&lt;project_name&gt;/</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
