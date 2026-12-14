@@ -10,6 +10,7 @@
                 "-std=c++17",
                 "${fileDirname}\\main.cpp",
                 "${fileDirname}\\generator.cpp",
+                "${fileDirname}\\solver.cpp",
                 "-o",
                 "${fileDirname}\\main.exe"
             ],
