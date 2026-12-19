@@ -7,6 +7,6 @@ using namespace std;
 extern int board[SIZE][SIZE];
 extern int Brow[SIZE], Bcol[SIZE], Bbox[SIZE];
 
-void MRVSolver();
+bool MRVSolver(int dif);
 
 #endif

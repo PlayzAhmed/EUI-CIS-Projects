@@ -11,6 +11,7 @@
                 "${fileDirname}\\main.cpp",
                 "${fileDirname}\\generator.cpp",
                 "${fileDirname}\\solver.cpp",
+                "${fileDirname}\\logical_steps.cpp",
                 "-o",
                 "${fileDirname}\\main.exe"
             ],

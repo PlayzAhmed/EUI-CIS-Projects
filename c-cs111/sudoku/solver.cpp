@@ -1,8 +1,10 @@
 #include "generator.h"
 #include "solver.h"
+#include "logical_steps.h"
 #include <cstring>
 #include <algorithm>
 #include <random>
+#include <iostream>
 
 int board[SIZE][SIZE];
 int Brow[SIZE], Bcol[SIZE], Bbox[SIZE];
@@ -61,13 +63,14 @@ void countSolutions(int& solutions) {
     return;
 }
 
-void randomCellRemoval() {
+bool randomCellRemoval(int dif) {
     int cells[81];
     for (int i = 0; i < 81; i++) cells[i] = i;
     shuffle(cells, cells+81, digRng);
     int i = 0, cnt = 0;
-
-    while (i < 81 && cnt < 20)
+    int x = (dif == 0? 48 : dif == 1? 56 : 64);
+    cout << "Random Cell" << endl;
+    while (i < 81 && cnt < x)
     {
         int r = cells[i] / 9;
         int c = cells[i] % 9;
@@ -75,7 +78,10 @@ void randomCellRemoval() {
 
         int num = board[r][c];
         int bit = 1 << num;
-
+        if (num == 0) {
+            i++;
+            continue;
+        }
         board[r][c] = 0;
         Brow[r] ^= bit;
         Bcol[c] ^= bit;
@@ -83,25 +89,32 @@ void randomCellRemoval() {
 
         int solutions = 0;
         countSolutions(solutions);
-        if (solutions != 1) {
+        if (solutions != 1 || !checkHumanLogic(board, Brow, Bcol, Bbox, dif, cnt+1)) {
             board[r][c] = num;
             Brow[r] |= bit;
             Bcol[c] |= bit;
             Bbox[b] |= bit;
         } else {
             cnt++;
-        }
+        } 
 
         i++;
     }
 
-    return;
+    
+
+    return checkHumanLogic(board, Brow, Bcol, Bbox, dif, cnt);
     
 }
 
 
-void MRVSolver() {
+bool MRVSolver(int dif) {
     setBoard();
-    randomCellRemoval();
-    return;
+    bool ans = randomCellRemoval(dif);
+    int cnt = 0;
+    while (!ans && cnt < 10) {
+        ans = randomCellRemoval(dif);
+        cnt++;
+    }
+    return ans;
 }
